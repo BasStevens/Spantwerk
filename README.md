@@ -13,7 +13,21 @@
   Versie 4.2.0 · Windows 10/11 (64-bit) · .NET 8 · WPF · NL / EN
 </p>
 
+<p align="center">
+  <a href="https://github.com/BasStevens/Spantwerk/releases/latest"><b>⬇️ Download Spantwerk 4.2.0 voor Windows</b></a>
+</p>
+
 ---
+
+## Downloaden
+
+1. Ga naar **[Releases › Spantwerk 4.2.0](https://github.com/BasStevens/Spantwerk/releases/latest)**.
+2. Klik onder *Assets* op **`Spantwerk_4.2.0_win-x64.zip`** (67 MB).
+3. Klik met de rechtermuisknop op de zip en kies **Alles uitpakken…**.
+4. Dubbelklik op **`Spantwerk.exe`**. Je hoeft niets te installeren.
+5. Zegt Windows *"Windows heeft uw pc beschermd"*? Klik dan op **Meer info** › **Toch uitvoeren**.
+
+> De repository is privé: downloaden kan alleen als je op GitHub bent ingelogd.
 
 ## Wat is Spantwerk?
 
